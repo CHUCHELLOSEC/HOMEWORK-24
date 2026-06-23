@@ -1,5 +1,5 @@
 package org.skypro.counter.controller;
-//test
+
 import org.skypro.counter.exception.DivisionByZeroException;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ExceptionHandler;
